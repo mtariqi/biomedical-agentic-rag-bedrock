@@ -1,0 +1,7 @@
+*.jsonl
+*.tsv
+*.csv
+!phase12_v5.csv
+*.faiss
+__pycache__/
+results*/
