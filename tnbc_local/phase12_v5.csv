@@ -1,0 +1,4 @@
+split,baseline,M6,M7
+Held-out pairs,0.369654,0.369661,0.378089
+Held-out cell lines,0.338019,0.337371,0.311367
+Both drugs unseen,0.122088,0.122132,0.123289
