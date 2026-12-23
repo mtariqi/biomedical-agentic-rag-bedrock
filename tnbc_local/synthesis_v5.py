@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : tnbc_local/synthesis_v5.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Local evidence comparison. The existing ask.py supplies the retrieval graph."""
 import argparse
 import csv

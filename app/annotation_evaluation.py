@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : app/annotation_evaluation.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Phase 6.3 expert annotation preparation and conservative evaluation.
 
 Candidate precision requires fully adjudicated predictions. Recall additionally

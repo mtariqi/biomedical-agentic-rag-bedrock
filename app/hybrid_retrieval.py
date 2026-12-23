@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : app/hybrid_retrieval.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Phase 4: PMID-grounded BM25 + real sentence embedding retrieval with RRF.
 
 The semantic model is optional and loaded only when hybrid search is requested.

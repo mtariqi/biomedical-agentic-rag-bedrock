@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : scripts/phase6_5_compare.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Run Phase 6.5 independent gold-pair evaluation; no label generation."""
 import argparse
 import json

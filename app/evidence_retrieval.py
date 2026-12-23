@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : app/evidence_retrieval.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Auditable PubMed abstract retrieval. No LLM or fabricated evidence.
 
 BM25 is a reproducible lexical baseline, not a semantic embedding model.

@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : app/prompts.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 SYSTEM_PROMPT = """You are a biomedical R&D intelligence assistant for vaccine and drug discovery.
 Answer only from retrieved evidence when possible. Separate evidence, limitations, mechanisms, and hypotheses.
 Never present a hypothesis as established fact. Return citations using PMID or source metadata.
