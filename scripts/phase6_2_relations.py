@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : scripts/phase6_2_relations.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Extract auditable candidate relationships from Phase 6 JSON."""
 import argparse
 import csv

@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : workflows/Snakefile
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 configfile: "workflows/config.yaml"
 
 QUESTION = config.get("question", "What evidence supports RTK and non-RTK kinase redundancy in breast cancer resistance?")

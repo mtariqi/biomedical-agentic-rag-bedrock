@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : app/biomedical_relation_binding.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Phase 6.4: conservative, explicitly scoped biomedical relation binding.
 
 This module creates *new* rule-based candidates. It does not alter the Phase

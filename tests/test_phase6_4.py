@@ -1,3 +1,11 @@
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : tests/test_phase6_4.py
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 """Phase 6.4 conservative binding regression tests."""
 from app.biomedical_relation_binding import (
     normalize_gene_mentions, bind_sentence, disease_context,

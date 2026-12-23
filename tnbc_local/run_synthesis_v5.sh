@@ -1,4 +1,12 @@
 #!/usr/bin/env bash
+# ==============================================================================
+# Project     : biomedical-agentic-rag-bedrock
+# File        : tnbc_local/run_synthesis_v5.sh
+# Author      : Md Tariqul Islam | Northeastern University
+# Affiliation : SCIRED | Ada Forsyth Institute | University of Western Florida |
+#               University of Arkansas for Medical Sciences
+# ==============================================================================
+
 set -eu
 cd "$(dirname "$0")"
 source "$HOME/miniforge3/etc/profile.d/conda.sh"
